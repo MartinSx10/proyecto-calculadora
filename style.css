@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #c599ff, #ffb765);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.wrapper {
+  background-color: #009efa;
+  width: 320px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.screen {
+  background-color: #ffffff;
+  color: #030303;
+  font-size: 2.5rem;
+  text-align: right;
+  padding: 20px;
+  min-height: 80px;
+}
+
+.calc-buttons {
+  display: flex;
+  flex-direction: column;
+}
+
+.calc-buttons-rows {
+  display: flex;
+}
+
+button {
+  border: none;
+  font-size: 1.9rem;
+  padding: 14px;
+  cursor: pointer;
+  background-color: #fae2ff;
+  color: #000000;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #ff4cf6;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.calc-button {
+  flex: 1;
+}
+
+.calc-buttons-double {
+  flex: 2;
+  background-color: #ffcc80;
+  font-weight: bold;
+}
+
+.calc-buttons-triple {
+  flex: 3;
+}
+
+.calc-buttons-double:hover {
+  background-color: #ffb74d;
+}
+
+.calc-buttons-triple:hover {
+  background-color: #f080ff;
+}
+
+/* Operadores */
+button:last-child {
+  background-color: #c74dff;
+  font-weight: bold;
+}
+
+button:last-child:hover {
+  background-color: #ef3aff;
+}
+
